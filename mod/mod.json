@@ -1,0 +1,27 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"id": "myriam.sayo-button",
+	"name": "Sayo Button",
+	"version": "v1.0.0",
+	"developer": "Myriam",
+	"description": "Jump with an Arduino + HC-05 button through the Sayo Bridge app",
+	"settings": {
+		"port": {
+			"type": "int",
+			"default": 47800,
+			"min": 1024,
+			"max": 65535,
+			"name": "Bridge port",
+			"description": "Local port the Sayo Bridge app sends button presses to. Must match the port in the app. Restart the game after changing it."
+		},
+		"show-notifications": {
+			"type": "bool",
+			"default": true,
+			"name": "Connection notifications",
+			"description": "Show a small notification when the button connects."
+		}
+	}
+}
